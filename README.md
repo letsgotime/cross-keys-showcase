@@ -2,7 +2,9 @@
 
 <h3 align="center">A website for a builder of private garages and car barns.</h3>
 
-<p align="center"><img src="assets/badges/nextjs-16.svg" alt="Next.js 16" height="28"> <img src="assets/badges/react-19.svg" alt="React 19" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/vercel.svg" alt="Vercel" height="28"></p>
+A website for a garage builder: Cross Keys Garage Builders shows each building and its plans and takes one inquiry form, built by Paddock20.
+
+<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="28"> <img src="assets/badges/react.svg" alt="React" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/vercel.svg" alt="Vercel" height="28"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
@@ -15,7 +17,7 @@
 
 <h3><img src="assets/head-features.png" alt="Feature rundown" width="100%"></h3>
 
-17 features, grouped by what they do for the owner.
+17 features, grouped by what they do.
 
 <p align="center"><img src="assets/features.png" alt="The features, grouped by group name" width="100%"></p>
 
@@ -51,13 +53,23 @@
 <tr><td width="30%" valign="top"><b>Search Setup</b></td><td valign="top">A sitemap and a robots file.</td></tr>
 </table>
 
-<h3><img src="assets/head-built.png" alt="How it is built" width="100%"></h3>
-
-**Stack.** Next.js 16 · React 19 · TypeScript · hosted on Vercel, with inquiries sent through an email service.
-
 <h3><img src="assets/head-screens.png" alt="Screens" width="100%"></h3>
 
 <p align="center"><img src="assets/screen-1.png" alt="The home page. A black barn at dusk, under the headline A home for the collection." width="100%"></p>
+
+<p align="center"><img src="assets/screen-2.png" alt="A plan page. The Black Barn Collection with its footprint, floor plan download and the compare button." width="100%"></p>
+
+<p align="center"><img src="assets/screen-3.png" alt="The first build and the inquiry form. Cross Keys 01 in real photographs, and the request an assessment page." width="100%"></p>
+
+<p align="center"><img src="assets/screen-4.png" alt="Glass doors and the plan library. The glass garage doors page, and the collector garage plan library on a phone." width="100%"></p>
+
+<h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
+
+**Built with:** `Next.js` · `React` · `TypeScript` · `Email notifications`
+
+<p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, Email notifications" width="100%"></p>
+
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
 
 ---
 
