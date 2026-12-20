@@ -4,7 +4,7 @@
 
 A website for a garage builder: Cross Keys Garage Builders shows each building and its plans and takes one inquiry form, built by Paddock20.
 
-<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="28"> <img src="assets/badges/react.svg" alt="React" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/vercel.svg" alt="Vercel" height="28"></p>
+<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="32"> <img src="assets/badges/react.svg" alt="React" height="32"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="32"> <img src="assets/badges/vercel.svg" alt="Vercel" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
