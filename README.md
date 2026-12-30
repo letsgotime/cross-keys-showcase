@@ -69,7 +69,7 @@ A website for a garage builder: Cross Keys Garage Builders shows each building a
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, Email notifications" width="100%"></p>
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
